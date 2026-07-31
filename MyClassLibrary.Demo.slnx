@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MyClassLibrary.Demo/MyClassLibrary.Demo.csproj" />
+  <Project Path="MyClassLibrary/MyClassLibrary.csproj" />
+</Solution>
